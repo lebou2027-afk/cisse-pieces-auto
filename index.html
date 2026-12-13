@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>CISSE PIÈCES DÉTACHÉES AUTOMOBILES</title>
+<html lang="fr"><head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a7a42">
+  <meta charset="utf-8"><title>CISSE PIÈCES DÉTACHÉES AUTOMOBILES</title>
 <meta name="claude:search" content="Logiciel de gestion commerciale CISSE PIÈCES DÉTACHÉES AUTOMOBILES : clients, fournisseurs, produits et stocks, vente rapide, factures, proforma, devis, bons de commande et de livraison, charges, prêts, dépôts et rapports. Aux couleurs vert clair, vert foncé et or d’une facture sénégalaise.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
@@ -800,4 +803,14 @@ if(m=st.match(/^(\w+)\((.*)\)$/))return FN[m[1]](...(m[2]?m[2].split(',').map(a=
 ['click','change','input'].forEach(t=>document.addEventListener(t,ev=>{const el=ev.target.closest&&ev.target.closest('[data-'+t+']');if(el)el.getAttribute('data-'+t).split(';').forEach(x=>x.trim()&&ex(x,el))}));
 const zf=()=>{const v=document.querySelector('.inv');if(v)v.style.zoom=Math.min(1,(innerWidth-24)/794)};addEventListener('resize',zf);const _rn=rn;rn=function(){_rn();zf()};
 rn();lk();syStart();
-</script></body></html>
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then(() => console.log('CISSE AUTO installé'))
+        .catch((err) => console.log('Erreur SW:', err));
+    });
+  }
+</script>
+</body></html>
